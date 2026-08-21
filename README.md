@@ -1,3 +1,5 @@
+
+
 # ToRRential Card processor
 
 * [INTRODUCTION](#introduction)
@@ -228,7 +230,7 @@ options:
                         set a file that contains card contents.
   -c FILE, --config FILE
                         set a config file to import config options. without
-                        this option, this program searches '~/.trrc'.
+                        this option, this program searches '~/.trrc', './.trrc'.
   --alias SECTION       set a section of a config file to apply options.
                         without this argument, the default is 'default'.
   -F IFS, --IFS IFS     set a delimiter of card contents to use any character
